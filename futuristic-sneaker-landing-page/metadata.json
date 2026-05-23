@@ -1,0 +1,6 @@
+{
+  "name": "Futuristic Sneaker Landing Page",
+  "description": "Premium landing page for a modern futuristic sneaker collection, showcasing an interactive mobile application and real-time customizer, based on a dark-emerald sleek product aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
